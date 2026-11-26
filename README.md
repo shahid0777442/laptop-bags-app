@@ -4,7 +4,6 @@
 
 Laptop bags web store (Node.js, no npm dependencies) with a GitHub Actions CI pipeline.
 
-> `YOUR_USERNAME` ko apne GitHub username se badlen, warna badge nazar nahi aayega.
 
 ## Screenshots
 
@@ -76,7 +75,7 @@ GitHub par **New repository** dabayen, naam `laptop-bags-app` rakhen.
 README, .gitignore ya license add **na** karen (repo khali rahe).
 
 ### Step 6: Code push karen
-Pehle is README mein `YOUR_USERNAME` badlen, phir:
+Phir:
 ```bash
 git init -b main
 git add .
