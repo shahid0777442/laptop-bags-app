@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f1ec; color: #222; }
+header { background: #1f2a33; color: #fff; padding: 20px 24px; }
+header h1 { margin: 0; }
+header span { color: #e8b04b; font-weight: 400; }
+header p { margin: 4px 0 0; opacity: .7; font-size: 14px; }
+main { display: grid; grid-template-columns: 1fr 320px; gap: 24px; padding: 24px; max-width: 1200px; margin: auto; }
+.filters { display: flex; gap: 12px; margin-bottom: 16px; }
+.filters input { flex: 1; min-width: 0; }
+input, select, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.card, aside { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.card { display: flex; flex-direction: column; }
+.card h3 { margin: 12px 0 4px; font-size: 17px; }
+.card p { margin: 0 0 10px; font-size: 14px; color: #666; }
+.card .price { color: #222; font-weight: 700; margin-top: auto; }
+.art { height: 130px; display: grid; place-items: center; background: #f4f1ec; border-radius: 8px; }
+.bag { position: relative; width: 96px; height: 76px; border-radius: 12px; margin-top: 14px; }
+.bag::before { content: ''; position: absolute; width: 40px; height: 18px; left: 22px; top: -18px; border: 6px solid; border-color: inherit; border-bottom: 0; border-radius: 14px 14px 0 0; }
+.bag::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 12px; height: 24px; border: 2px solid rgba(255,255,255,.5); border-radius: 6px; }
+button { background: #1f2a33; color: #fff; border: 0; border-radius: 6px; padding: 10px; cursor: pointer; font: inherit; }
+button:hover { background: #34495a; }
+aside { align-self: start; }
+aside h2 { margin-top: 0; }
+#cart { list-style: none; padding: 0; }
+#cart li { display: flex; justify-content: space-between; gap: 8px; align-items: center; margin-bottom: 8px; font-size: 14px; }
+#cart button { padding: 2px 8px; }
+input, textarea, select { min-width: 0; max-width: 100%; }
+form { display: flex; flex-direction: column; gap: 8px; }
+@media (max-width: 760px) { main { grid-template-columns: minmax(0, 1fr); padding: 16px; } }

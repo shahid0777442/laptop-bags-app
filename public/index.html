@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basta Laptop Bags</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Basta <span>Laptop Bags</span></h1>
+    <p>Demo store. No real payment is taken.</p>
+  </header>
+  <main>
+    <section>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search bags..." aria-label="Search bags">
+        <select id="type" aria-label="Bag type">
+          <option value="">All types</option>
+          <option value="backpack">Backpack</option>
+          <option value="sleeve">Sleeve</option>
+          <option value="messenger">Messenger / Briefcase</option>
+        </select>
+      </div>
+      <div id="products" class="grid"></div>
+    </section>
+    <aside>
+      <h2>Your cart</h2>
+      <ul id="cart"></ul>
+      <p class="total">Total: <strong id="total">Rs 0</strong></p>
+      <form id="order">
+        <input name="name" placeholder="Full name" required>
+        <input name="phone" placeholder="Phone e.g. 0300 1234567" required>
+        <textarea name="address" placeholder="Delivery address" required></textarea>
+        <button type="submit">Place order</button>
+      </form>
+      <p id="message" role="status"></p>
+    </aside>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

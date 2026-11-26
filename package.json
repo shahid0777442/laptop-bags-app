@@ -1,0 +1,13 @@
+{
+  "name": "laptop-bags-app",
+  "version": "1.0.0",
+  "description": "Laptop bags web store with a GitHub Actions CI pipeline",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "node scripts/check-syntax.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}
