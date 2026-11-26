@@ -6,6 +6,24 @@ Laptop bags web store (Node.js, no npm dependencies) with a GitHub Actions CI pi
 
 > `YOUR_USERNAME` ko apne GitHub username se badlen, warna badge nazar nahi aayega.
 
+## Screenshots
+
+### 1. Home page
+![Home page](docs/screenshots/1-home.png)
+
+### 2. Cart aur order form
+![Cart aur order form](docs/screenshots/2-cart.png)
+
+### 3. Order placed
+![Order confirmation](docs/screenshots/3-order-placed.png)
+
+## API
+| Method | Path | Kaam |
+|---|---|---|
+| GET | `/health` | App chal rahi hai ya nahi |
+| GET | `/api/products?type=sleeve&search=slim` | Products, filter ke saath |
+| POST | `/api/orders` | Order: `name`, `phone`, `address`, `items: [{id, qty}]` |
+
 ## Features
 - Product list, search aur type filter
 - Cart aur order form (total server par calculate hota hai)
@@ -19,6 +37,7 @@ src/                       server, business logic, products
 public/                    frontend (HTML, CSS, JS)
 test/app.test.js           automated tests
 scripts/check-syntax.js    syntax check
+docs/screenshots/          README ki images
 Dockerfile                 container image
 ```
 
