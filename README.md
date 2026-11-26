@@ -1,6 +1,6 @@
 # Basta Laptop Bags
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+[![CI](https://github.com/shahid0777442/laptop-bags-app/actions/workflows/ci.yml/badge.svg)](https://github.com/shahid0777442/laptop-bags-app/actions/workflows/ci.yml)
 
 Laptop bags web store (Node.js, no npm dependencies) with a GitHub Actions CI pipeline.
 
